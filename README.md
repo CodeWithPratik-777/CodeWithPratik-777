@@ -6,6 +6,7 @@ I'm a Computer Science & Engineering student at MIT ADT University, Pune, buildi
 
 ## Selected projects
 
+- [PlantWellness](https://github.com/CodeWithPratik-777/PlantWellness) — A plant-health app with leaf-image diagnosis, an Agro-AI assistant, dashboard and community features. [Live app](https://plantwellness.onrender.com).
 - [AI News Verifier](https://github.com/CodeWithPratik-777/AI-News-Verifier) — A news-classification web app using a BiLSTM with attention, with URL and manual text input.
 - [Crop Yield Prediction](https://github.com/CodeWithPratik-777/Crop-Yield-Prediction) — A collaborative Streamlit app that recommends crops from soil and weather inputs, with optional AI-generated advice.
 - [Portfolio](https://codewithpratik-777.github.io/Portfolio/) — My projects and work, with [source code](https://github.com/CodeWithPratik-777/Portfolio).
