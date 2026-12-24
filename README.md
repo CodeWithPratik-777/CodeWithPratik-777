@@ -2,7 +2,7 @@
 
 **AI/ML & Full-Stack Developer | B.Tech CSE (AI & Analytics)**
 
-I'm a Computer Science & Engineering student at MIT ADT University, Pune, building practical AI and web applications. My work spans machine learning, deep learning, natural language processing, REST APIs, and responsive interfaces.
+I'm a Computer Science & Engineering student at MIT ADT University, Pune, building practical AI and web applications. My work spans machine learning, deep learning, generative AI, natural language processing, REST APIs, and responsive interfaces.
 
 ## Selected projects
 
@@ -12,7 +12,7 @@ I'm a Computer Science & Engineering student at MIT ADT University, Pune, buildi
 - [Portfolio](https://codewithpratik-777.github.io/Portfolio/) — My projects and work, with [source code](https://github.com/CodeWithPratik-777/Portfolio).
 ## Technical toolkit
 
-- **AI/ML & data:** Python, TensorFlow, Keras, scikit-learn, NumPy, pandas, Matplotlib
+- **AI/ML & data:** Python, TensorFlow, Keras, scikit-learn, NumPy, pandas, Matplotlib, Generative AI, natural language processing (NLP)
 - **Web:** JavaScript, React, Node.js, Express.js, Flask, HTML, CSS, Tailwind CSS, Bootstrap
 - **Databases & tools:** MongoDB, MySQL, Git, GitHub, Postman
 
